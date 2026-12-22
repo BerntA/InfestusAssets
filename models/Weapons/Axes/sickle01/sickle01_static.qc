@@ -1,5 +1,5 @@
 $staticprop
-$modelname "static/items/axes/sickle01.mdl"
+$modelname "items/static/axes/sickle01.mdl"
 $model "studio" "ref.smd"
 $surfaceprop "metal"
 $illumposition -1.383 -0.281 11.117
